@@ -5,20 +5,19 @@ This project was customized and adapted to better reflect the style and content 
 
 ## 🚀 Live Demo
 
-[View the website](https://mistahuman.github.io/portfolio-davidesigillo)
+[View the website](https://daddysiggi.github.io/)
 
 ## 🧰 Tech Stack
 
 - **Astro** – Static site builder
-- **Tailwind CSS** – Utility-first CSS framework (used in the template)
-- **Markdown / MDX** – For content structure
+- **Markdown** – Project content (`src/content/work/`)
 
 ## 🛠️ Getting Started
 
 To run the project locally:
 
 ```bash
-git clone https://github.com/mistahuman/portfolio-davidesigillo.git
-cd portfolio-davidesigillo
+git clone https://github.com/daddysiggi/daddysiggi.github.io.git
+cd daddysiggi.github.io
 npm install
 npm run dev

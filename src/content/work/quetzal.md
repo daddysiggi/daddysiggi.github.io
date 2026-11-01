@@ -1,7 +1,7 @@
 ---
 title: Quetzal
-publishDate: 2019-12-01 00:00:00
-img: assets/quetzal.gif
+publishDate: 2019-12-05 00:00:00
+img: assets/quetzal.mp4
 
 img_alt: quetzal
 description: | 

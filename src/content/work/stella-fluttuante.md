@@ -1,7 +1,7 @@
 ---
 title: Stella Fluttuante
-publishDate: 2019-12-01 00:00:00
-img: assets/stella-fluttuante.gif
+publishDate: 2019-12-04 00:00:00
+img: assets/stella-fluttuante.mp4
 img_alt: stella-fluttuante
 description: |
 tags:

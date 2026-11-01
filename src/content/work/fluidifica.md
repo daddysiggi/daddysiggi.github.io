@@ -1,7 +1,7 @@
 ---
 title: FLUIDIFICA
-publishDate: 2019-12-01 00:00:00
-img: assets/fluidifica.gif
+publishDate: 2019-12-03 00:00:00
+img: assets/fluidifica.mp4
 img_alt: Fluidifica
 description: |
   

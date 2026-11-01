@@ -1,7 +1,7 @@
 ---
 title: Non una festa Loro Piana
 publishDate: 2025-12-01 00:00:00
-img: assets/loropiana.gif
+img: assets/loropiana.mp4
 img_alt: loropiana
 description: |
   

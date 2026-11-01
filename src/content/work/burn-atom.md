@@ -1,7 +1,7 @@
 ---
 title: Atomo che brucia
-publishDate: 2019-12-01 00:00:00
-img: assets/burn-atom.gif
+publishDate: 2019-12-02 00:00:00
+img: assets/burn-atom.mp4
 img_alt: burn-atom
 description: |
   
