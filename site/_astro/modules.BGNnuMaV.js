@@ -1,0 +1,1 @@
+const t=[{id:"bio",title:"Bio",path:"bio",corner:"top-left"},{id:"visual",title:"Visual",path:"visual",corner:"top-right"},{id:"music",title:"Music",path:"music",corner:"bottom-left"},{id:"other",title:"Other Projects",path:"other-projects",corner:"bottom-right"}],o="home";export{o as H,t as M};

@@ -1,23 +1,18 @@
-# Portfolio Davide Sigillo
+# daddysiggi.github.io
 
-A clean and modern portfolio website built with [Astro](https://astro.build/), based on the official **Astro Portfolio Starter Template**.  
-This project was customized and adapted to better reflect the style and content of the person it represents (my bro).
+Qui c'è solo il sito **già costruito** (cartella `site/`) del nuovo portfolio. Il codice sorgente
+sta in un repository privato.
 
-## 🚀 Live Demo
+## Vecchio portfolio
 
-[View the website](https://daddysiggi.github.io/)
+Il vecchio portfolio (Astro) è congelato, così com'era online fino al 22/12/2026:
 
-## 🧰 Tech Stack
+- ramo `old-portfolio`
+- tag `portfolio-v1-2026-12-22`
 
-- **Astro** – Static site builder
-- **Markdown** – Project content (`src/content/work/`)
+Per rimetterlo online basta riportare `main` a quella versione (GitHub lo ricostruisce da solo in
+un paio di minuti):
 
-## 🛠️ Getting Started
-
-To run the project locally:
-
-```bash
-git clone https://github.com/daddysiggi/daddysiggi.github.io.git
-cd daddysiggi.github.io
-npm install
-npm run dev
+```
+git push --force origin old-portfolio:main
+```
