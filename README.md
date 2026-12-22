@@ -10,9 +10,12 @@ Il vecchio portfolio (Astro) è congelato, così com'era online fino al 22/12/20
 - ramo `old-portfolio`
 - tag `portfolio-v1-2026-12-22`
 
-Per rimetterlo online basta riportare `main` a quella versione (GitHub lo ricostruisce da solo in
-un paio di minuti):
+Per rimetterlo online basta copiare su `main` la versione già costruita (GitHub la pubblica da
+sola in un paio di minuti):
 
 ```
-git push --force origin old-portfolio:main
+git push --force origin old-portfolio-site:main
 ```
+
+Il ramo `old-portfolio-site` contiene il vecchio sito già costruito: si pubblica allo stesso modo
+del nuovo, sia dal ramo sia dal workflow.
