@@ -1,6 +1,6 @@
 # daddysiggi.github.io
 
-Qui c'è solo il sito **già costruito** (cartella `site/`) del nuovo portfolio. Il codice sorgente
+Qui c'è solo il sito **già costruito** del nuovo portfolio. Il codice sorgente
 sta in un repository privato.
 
 ## Vecchio portfolio
